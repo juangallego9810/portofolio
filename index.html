@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juan Esteban | Desarrollador .NET</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Cursor personalizado -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Fondo animado -->
+    <div class="bg-gradient"></div>
+    <div class="bg-grid"></div>
+    
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#inicio" class="logo">
+                <span class="logo-text">JE</span>
+                <span class="logo-dot"></span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#inicio" class="nav-link active">Inicio</a></li>
+                <li><a href="#sobre-mi" class="nav-link">Sobre Mí</a></li>
+                <li><a href="#habilidades" class="nav-link">Habilidades</a></li>
+                <li><a href="#contacto" class="nav-link">Contacto</a></li>
+            </ul>
+            <button class="nav-toggle" aria-label="Menú">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="badge-dot"></span>
+                    Disponible para proyectos
+                </div>
+                <h1 class="hero-title">
+                    Hola, soy <span class="gradient-text">Juan Esteban</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Desarrollador <span class="typed-text">.NET</span>
+                </p>
+                <p class="hero-description">
+                    Transformo ideas en soluciones digitales robustas y escalables. 
+                    Especializado en desarrollo empresarial con tecnologías Microsoft.
+                </p>
+                <div class="hero-cta">
+                    <a href="#contacto" class="btn btn-primary">
+                        <span>Iniciar Proyecto</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#sobre-mi" class="btn btn-ghost">
+                        <span>Conocer más</span>
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">5+</span>
+                        <span class="stat-label">Años de experiencia</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item stat-highlight">
+                        <span class="stat-number stat-available">Disponible</span>
+                        <span class="stat-label">Abierto a proyectos y oportunidades</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="code-window">
+                    <div class="window-header">
+                        <div class="window-dots">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                        </div>
+                        <span class="window-title">developer.cs</span>
+                    </div>
+                    <div class="window-content">
+                        <pre><code><span class="code-keyword">public class</span> <span class="code-class">Developer</span>
+{
+    <span class="code-keyword">public string</span> Name => <span class="code-string">"Juan Esteban"</span>;
+    <span class="code-keyword">public string[]</span> Skills => 
+    [
+        <span class="code-string">".NET"</span>, <span class="code-string">"SQL Server"</span>,
+        <span class="code-string">"WordPress"</span>, <span class="code-string">"PHP"</span>
+    ];
+    
+    <span class="code-keyword">public async Task</span>&lt;<span class="code-class">Solution</span>&gt; 
+        <span class="code-method">CreateSolution</span>(<span class="code-class">Problem</span> problem)
+    {
+        <span class="code-keyword">return await</span> Solve(problem);
+    }
+}</code></pre>
+                    </div>
+                </div>
+                <div class="floating-icons">
+                    <div class="float-icon icon-1"><i class="fab fa-microsoft"></i></div>
+                    <div class="float-icon icon-2"><i class="fas fa-database"></i></div>
+                    <div class="float-icon icon-3"><i class="fab fa-php"></i></div>
+                    <div class="float-icon icon-4"><i class="fab fa-wordpress"></i></div>
+                </div>
+            </div>
+        </div>
+        <a href="#sobre-mi" class="scroll-indicator">
+            <span class="scroll-text">Scroll</span>
+            <div class="scroll-line"></div>
+        </a>
+    </section>
+
+    <!-- Sobre Mí -->
+    <section id="sobre-mi" class="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Conóceme</span>
+                <h2 class="section-title">Sobre Mí</h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-image-wrapper">
+                    <div class="about-image">
+                        <img src="img/tu-foto.jpg" alt="Juan Esteban - Desarrollador .NET" loading="lazy">
+                        <div class="image-overlay"></div>
+                    </div>
+                    <div class="experience-badge">
+                        <span class="exp-number">5+</span>
+                        <span class="exp-text">Años de<br>Experiencia</span>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <h3 class="about-heading">
+                        Desarrollador apasionado por crear 
+                        <span class="gradient-text">soluciones innovadoras</span>
+                    </h3>
+                    <p class="about-text">
+                        Soy un desarrollador de software con más de 5 años de experiencia 
+                        en el ecosistema Microsoft. Me especializo en crear aplicaciones 
+                        empresariales robustas y escalables que resuelven problemas reales.
+                    </p>
+                    <p class="about-text">
+                        Mi enfoque combina las mejores prácticas de desarrollo con un 
+                        profundo entendimiento de las necesidades del negocio, garantizando 
+                        soluciones que generan valor real.
+                    </p>
+                    <div class="about-highlights">
+                        <div class="highlight-item">
+                            <div class="highlight-icon">
+                                <i class="fas fa-code"></i>
+                            </div>
+                            <div class="highlight-content">
+                                <h4>Código Limpio</h4>
+                                <p>Desarrollo siguiendo principios SOLID y patrones de diseño</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-icon">
+                                <i class="fas fa-rocket"></i>
+                            </div>
+                            <div class="highlight-content">
+                                <h4>Alto Rendimiento</h4>
+                                <p>Optimización y escalabilidad en cada proyecto</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Habilidades -->
+    <section id="habilidades" class="skills">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-tag">Expertise</span>
+                <h2 class="section-title">Mis Habilidades</h2>
+                <p class="section-description">
+                    Tecnologías y herramientas que domino para crear soluciones excepcionales
+                </p>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-card" data-aos="fade-up">
+                    <div class="skill-icon">
+                        <i class="fab fa-microsoft"></i>
+                    </div>
+                    <h3 class="skill-title">.NET Framework</h3>
+                    <p class="skill-description">
+                        Desarrollo de aplicaciones empresariales con C#, ASP.NET Core, 
+                        Entity Framework y arquitecturas modernas.
+                    </p>
+                    <div class="skill-tags">
+                        <span class="tag">C#</span>
+                        <span class="tag">ASP.NET</span>
+                        <span class="tag">Entity Framework</span>
+                    </div>
+                </div>
+                <div class="skill-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="skill-icon">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h3 class="skill-title">SQL Server</h3>
+                    <p class="skill-description">
+                        Diseño, optimización y administración de bases de datos. 
+                        Stored procedures, triggers y análisis de rendimiento.
+                    </p>
+                    <div class="skill-tags">
+                        <span class="tag">T-SQL</span>
+                        <span class="tag">SSIS</span>
+                        <span class="tag">Performance</span>
+                    </div>
+                </div>
+                <div class="skill-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="skill-icon">
+                        <i class="fab fa-wordpress"></i>
+                    </div>
+                    <h3 class="skill-title">WordPress</h3>
+                    <p class="skill-description">
+                        Desarrollo de temas personalizados, plugins y soluciones 
+                        e-commerce con WooCommerce.
+                    </p>
+                    <div class="skill-tags">
+                        <span class="tag">Themes</span>
+                        <span class="tag">Plugins</span>
+                        <span class="tag">WooCommerce</span>
+                    </div>
+                </div>
+                <div class="skill-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="skill-icon">
+                        <i class="fab fa-php"></i>
+                    </div>
+                    <h3 class="skill-title">PHP</h3>
+                    <p class="skill-description">
+                        Desarrollo backend con PHP moderno, frameworks como Laravel 
+                        y arquitectura MVC.
+                    </p>
+                    <div class="skill-tags">
+                        <span class="tag">Laravel</span>
+                        <span class="tag">APIs REST</span>
+                        <span class="tag">MVC</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="contact">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <div class="section-header">
+                        <span class="section-tag">Contacto</span>
+                        <h2 class="section-title">Trabajemos Juntos</h2>
+                    </div>
+                    <p class="contact-description">
+                        ¿Tienes un proyecto en mente? Me encantaría escucharte y 
+                        ayudarte a convertir tu idea en realidad.
+                    </p>
+                    
+                    <div class="contact-methods">
+                        <a href="mailto:juanestebancruzgallego@gmail.com" class="contact-method">
+                            <div class="method-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="method-content">
+                                <span class="method-label">Email</span>
+                                <span class="method-value">juanestebancruzgallego@gmail.com</span>
+                            </div>
+                        </a>
+                        <a href="https://api.whatsapp.com/send?text=Hola👋🏼&phone=3013822243" target="_blank" class="contact-method">
+                            <div class="method-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="method-content">
+                                <span class="method-label">Teléfono</span>
+                                <span class="method-value">+57 301 382 2243</span>
+                            </div>
+                        </a>
+                        <div class="contact-method">
+                            <div class="method-icon">
+                                <i class="fas fa-location-dot"></i>
+                            </div>
+                            <div class="method-content">
+                                <span class="method-label">Ubicación</span>
+                                <span class="method-value">Medellín, Colombia</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/in/juan-cruz-gallego/" target="_blank" class="social-link" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://github.com/juangallego9810" target="_blank" class="social-link" aria-label="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <!--a href="#" class="social-link" aria-label="Twitter">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a-->
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Nombre</label>
+                            <input type="text" id="name" name="name" required placeholder="Tu nombre completo">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required placeholder="tu@email.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Asunto</label>
+                            <input type="text" id="subject" name="subject" required placeholder="¿En qué puedo ayudarte?">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Mensaje</label>
+                            <textarea id="message" name="message" required placeholder="Cuéntame sobre tu proyecto..." rows="5"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">
+                            <span>Enviar Mensaje</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#inicio" class="logo">
+                        <span class="logo-text">JE</span>
+                        <span class="logo-dot"></span>
+                    </a>
+                    <p>Creando soluciones digitales excepcionales.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#inicio">Inicio</a>
+                    <a href="#sobre-mi">Sobre Mí</a>
+                    <a href="#habilidades">Habilidades</a>
+                    <a href="#contacto">Contacto</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Juan Esteban. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast de éxito -->
+    <div class="toast" id="successToast">
+        <div class="toast-icon">
+            <i class="fas fa-check"></i>
+        </div>
+        <div class="toast-content">
+            <h4>¡Mensaje enviado!</h4>
+            <p>Te responderé lo antes posible.</p>
+        </div>
+        <button class="toast-close" onclick="hideToast()">
+            <i class="fas fa-times"></i>
+        </button>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
